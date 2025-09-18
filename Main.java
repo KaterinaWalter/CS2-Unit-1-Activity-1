@@ -14,6 +14,14 @@ public class Main {
       String player = input.nextLine();
       System.out.println("Welcome " + player);
 
+      // Create variables for each placeholder word
+      String emotion = "tired";
+      String pet = "cat";
+      String verbPastTense = "destroyed";
+
+      // Print your story line by line
+      System.out.println("I woke up feeling " + emotion + " today.");
+      System.out.println("My " + pet + " " + verbPastTense + " my HW");
 
    }
 }
